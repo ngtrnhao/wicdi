@@ -1,0 +1,105 @@
+# ==========================================
+# 1. COMPILER & BUILD OUTPUTS
+# ==========================================
+dist/
+build/
+out/
+bin/
+obj/
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+
+# ==========================================
+# 2. DEPENDENCIES & PACKAGES
+# ==========================================
+# Node.js
+node_modules/
+jspm_packages/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Java / Maven / Gradle
+.gradle/
+/build/
+target/
+
+# Ruby
+.bundle/
+vendor/bundle/
+
+# ==========================================
+# 3. ENVIRONMENT VARIABLES & SECRETS
+# ==========================================
+# Never commit credentials, API keys, or tokens
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+secrets.json
+
+# ==========================================
+# 4. OS SPECIFIC FILES
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+
+# ==========================================
+# 5. IDE / CODE EDITOR FILES
+# ==========================================
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains (IntelliJ, WebStorm, PyCharm, etc.)
+.idea/
+
+# Eclipse
+.metadata/
+.classpath
+.project
+.settings/
+
+# Vim
+*.swp
+*.swo
+
+# ==========================================
+# 6. LOGS AND TEMPORARY FILES
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.bak
